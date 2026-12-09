@@ -179,6 +179,7 @@ input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:va
 .sheet::before{content:"";display:block;width:40px;height:5px;border-radius:3px;background:var(--line);margin:-6px auto 12px}
 @keyframes up{from{transform:translateY(100%)}to{transform:none}}
 .toast{position:fixed;z-index:40;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:14px;padding:10px 10px 10px 16px;display:flex;gap:10px;align-items:center;font-size:15px;width:max-content;max-width:calc(100% - 32px);box-shadow:0 6px 24px #0003}
+.toast[hidden]{display:none}
 .toast button{min-height:36px;background:transparent;color:inherit;text-decoration:underline}
 </style>
 <div class="scrim" id="scrim" hidden></div>
