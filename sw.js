@@ -1,6 +1,6 @@
 // 오프라인에서도 열리도록 앱 파일을 저장해 둡니다.
 // 앱을 고치면 아래 버전 숫자를 올려야 폰에 새 버전이 반영됩니다.
-const CACHE = 'xyzal-v1';
+const CACHE = 'xyzal-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
